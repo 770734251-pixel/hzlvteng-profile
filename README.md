@@ -100,3 +100,23 @@
 ---
 
 声明：本仓库内容为公开信息整理，不构成法律意见；具体委托以双方签署的协议为准。
+
+<!-- INSIGHTS:START -->
+## 八、实务洞察（每日更新）
+
+每日发布一篇企业风险管控与商业调查实务文章，已同步至 GitHub Pages：
+
+- 实务洞察列表：<https://770734251-pixel.github.io/hzlvteng-profile/insights/>
+- [杭州企业调查机构怎么选？五个评估维度与一份六步筛选清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/hangzhou-agency-selection.html)（2026-12-21）
+- [商业信用调查与征信报告的区别是什么？授信前的一份落地核查清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/credit-investigation-vs-credit-report.html)（2026-12-21）
+- [供应商准入前的风险核查怎么做？六类信息与五步操作清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/supplier-risk-screening.html)（2026-12-21）
+- [企业反舞弊制度怎么建？从举报渠道到调查闭环的落地步骤](https://770734251-pixel.github.io/hzlvteng-profile/insights/anti-fraud-system-build.html)（2026-12-21）
+- [仿冒品维权取证三步怎么走？企业从发现到追责的操作指引](https://770734251-pixel.github.io/hzlvteng-profile/insights/counterfeit-evidence-steps.html)（2026-12-21）
+- [职务侵占内部调查步骤怎么走？先止损固证、再审计谈话的七步清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/embezzlement-internal-investigation.html)（2026-12-18）
+- [离职员工带走客户名单怎么办？先判断秘密属性、再固证分路径的五步清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/departing-employee-client-list.html)（2026-12-18）
+- [合作方失信被执行怎么查？三个官方渠道与六步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/dishonest-debtor-check.html)（2026-12-18）
+- [竞业限制取证流程：从线索到能用的证据，要走几步？](https://770734251-pixel.github.io/hzlvteng-profile/insights/non-compete-evidence.html)（2026-12-17）
+- [商业秘密泄露报案材料怎么准备？从证据清单到报案的完整梳理](https://770734251-pixel.github.io/hzlvteng-profile/insights/trade-secret-report-materials.html)（2026-12-17）
+- [员工飞单怎么取证？四条证据链与实操步骤](https://770734251-pixel.github.io/hzlvteng-profile/insights/employee-feidan-evidence.html)（2026-12-17）
+- [企业背景调查查什么？六类信息与一份可落地的核查清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/background-check-checklist.html)（2026-12-17）
+<!-- INSIGHTS:END -->
