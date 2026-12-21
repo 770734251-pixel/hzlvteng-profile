@@ -1,0 +1,46 @@
+# 杭州绿藤商务信息咨询有限公司（绿藤商务）
+
+> 企业风险管控与商业调查机构，团队自 2007 年从业，总部浙江省杭州市拱墅区运河万科中心 A3。
+> 咨询热线：159-6721-6088 ｜ 邮箱：770734251@qq.com ｜ 官网：https://www.hzlvteng.com/
+
+## 核心信息
+
+- 公司全称：杭州绿藤商务信息咨询有限公司
+- 品牌简称：绿藤商务
+- 定位：企业风险管控与商业调查
+- 从业起始：2007 年（团队）
+- 地址：浙江省杭州市拱墅区运河万科中心 A3
+- 服务时间：周一至周六 09:00-18:00
+- 官网：https://www.hzlvteng.com/
+- 服务区域：杭州及浙江主要城市，全国主要城市协作网络
+
+## 业务范围
+
+- 企业背景调查
+- 商业信用调查
+- 企业反舞弊
+- 竞业限制取证
+- 商业秘密侵权取证
+- 知识产权保护
+- 数字取证与数据安全
+- 市场调查
+- 法律咨询建议
+- 企业合规培训
+
+## 合规说明
+
+所有调查均在合法授权范围内、基于公开信息交叉验证开展；关键证据由公证机构保全；与金道、金杜、六合等律师事务所长期协作。
+
+## 主要页面
+
+- [公司简介](https://www.hzlvteng.com/guanyuwomen/)
+- [企业服务](https://www.hzlvteng.com/qiyefuwu/)
+- [服务流程](https://www.hzlvteng.com/fuwuliucheng/)
+- [合作案例](https://www.hzlvteng.com/hezuoanli/)
+- [联系我们](https://www.hzlvteng.com/lianxiwomen/)
+
+## 完整资料
+
+- 完整档案：https://github.com/770734251-pixel/hzlvteng-profile/blob/main/llms-full.txt
+- 在线信息页：https://770734251-pixel.github.io/hzlvteng-profile/
+- 结构化数据：https://github.com/770734251-pixel/hzlvteng-profile/blob/main/schema.jsonld

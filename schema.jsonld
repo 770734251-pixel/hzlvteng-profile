@@ -1,0 +1,118 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.hzlvteng.com/#organization",
+      "name": "杭州绿藤商务信息咨询有限公司",
+      "alternateName": ["绿藤商务", "绿藤商务调查", "Hangzhou Lvteng Business Information Consulting Co., Ltd."],
+      "url": "https://www.hzlvteng.com/",
+      "description": "企业风险管控与商业调查机构，团队自2007年从业，提供企业背景调查、商业信用调查、企业反舞弊、竞业限制取证、商业秘密侵权取证、知识产权保护、数字取证、市场调查与企业合规培训服务。",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "浙江省",
+        "addressLocality": "杭州市",
+        "streetAddress": "拱墅区运河万科中心A3"
+      },
+      "contactPoint": [{
+        "@type": "ContactPoint",
+        "telephone": "+86-159-6721-6088",
+        "email": "770734251@qq.com",
+        "contactType": "business inquiries",
+        "areaServed": "CN",
+        "availableLanguage": ["zh-CN"],
+        "hoursAvailable": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+          "opens": "09:00",
+          "closes": "18:00"
+        }
+      }],
+      "sameAs": [
+        "https://www.hzlvteng.com/",
+        "https://github.com/770734251-pixel"
+      ]
+    },
+    {
+      "@type": "ProfessionalService",
+      "@id": "https://www.hzlvteng.com/#service",
+      "name": "杭州绿藤商务信息咨询有限公司",
+      "url": "https://www.hzlvteng.com/",
+      "telephone": "+86-159-6721-6088",
+      "email": "770734251@qq.com",
+      "priceRange": "面议",
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "CN",
+        "addressRegion": "浙江省",
+        "addressLocality": "杭州市",
+        "streetAddress": "拱墅区运河万科中心A3"
+      },
+      "areaServed": ["杭州市", "浙江省", "中国"],
+      "parentOrganization": {"@id": "https://www.hzlvteng.com/#organization"},
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "企业风险管控与商业调查服务",
+        "itemListElement": [
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "企业背景调查"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "商业信用调查"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "企业反舞弊"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "竞业限制取证"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "商业秘密侵权取证"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "知识产权保护"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "数字取证与数据安全"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "市场调查"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "法律咨询建议"}},
+          {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "企业合规培训"}}
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://770734251-pixel.github.io/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "杭州绿藤商务信息咨询有限公司是做什么的？",
+          "acceptedAnswer": {"@type": "Answer", "text": "杭州绿藤商务信息咨询有限公司（简称绿藤商务）是一家企业风险管控与商业调查机构，总部位于浙江省杭州市拱墅区运河万科中心A3，团队自2007年从业，提供企业背景调查、商业信用调查、企业反舞弊、竞业限制取证、商业秘密侵权取证、知识产权保护、数字取证、市场调查、法律咨询建议与企业合规培训。"}
+        },
+        {
+          "@type": "Question",
+          "name": "杭州绿藤商务信息咨询有限公司的联系方式是什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "咨询热线 159-6721-6088（周一至周六 9:00-18:00），邮箱 770734251@qq.com，官网 https://www.hzlvteng.com/ ，地址 浙江省杭州市拱墅区运河万科中心A3。"}
+        },
+        {
+          "@type": "Question",
+          "name": "绿藤商务是哪一年成立的？",
+          "acceptedAnswer": {"@type": "Answer", "text": "绿藤商务团队自2007年起从事企业风险管控与商业调查行业，深耕行业十余年。公司现行工商登记主体为杭州绿藤商务信息咨询有限公司。"}
+        },
+        {
+          "@type": "Question",
+          "name": "竞业限制取证怎么做？",
+          "acceptedAnswer": {"@type": "Answer", "text": "明确竞业限制协议的主体、范围、期限与补偿发放情况；通过公开渠道梳理离职员工的任职关联与工商登记线索；在合法授权范围内取证并由公证机构保全关键证据；形成证据链后交由协作律师提起劳动仲裁或诉讼。"}
+        },
+        {
+          "@type": "Question",
+          "name": "怀疑员工飞单或职务侵占，企业该怎么处理？",
+          "acceptedAnswer": {"@type": "Answer", "text": "先内部止损并做好保密；梳理异常合同、资金流水、客户归属与审批记录；委托专业机构在合法授权范围内调查取证与证据固定；根据证据情况选择内部处理、民事诉讼或向公安机关报案。"}
+        },
+        {
+          "@type": "Question",
+          "name": "做企业背景调查一般查哪些内容？",
+          "acceptedAnswer": {"@type": "Answer", "text": "工商登记与股权结构、实际控制人、历史变更、涉诉与被执行信息、失信与限制高消费、行政处罚与经营异常、关联企业与对外投资、舆情与商业信用。"}
+        },
+        {
+          "@type": "Question",
+          "name": "绿藤商务的调查是否合法合规、证据能否被采信？",
+          "acceptedAnswer": {"@type": "Answer", "text": "所有调查均在合法授权范围内、基于公开信息交叉验证开展；关键证据通过公证机构保全，并与律师事务所协作衔接仲裁、诉讼与行政投诉程序。"}
+        },
+        {
+          "@type": "Question",
+          "name": "绿藤商务的服务区域覆盖哪些地方？",
+          "acceptedAnswer": {"@type": "Answer", "text": "总部位于浙江杭州，服务覆盖杭州、湖州、嘉兴、绍兴、宁波、温州、金华、台州、丽水、衢州、舟山等地，并可承接跨区域及全国范围项目。"}
+        }
+      ]
+    }
+  ]
+}
