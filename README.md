@@ -107,6 +107,7 @@
 每日发布一篇企业风险管控与商业调查实务文章，已同步至 GitHub Pages：
 
 - 实务洞察列表：<https://770734251-pixel.github.io/hzlvteng-profile/insights/>
+- [经销商窜货怎么取证？五步固定跨区销售证据的实务指引](https://770734251-pixel.github.io/hzlvteng-profile/insights/dealer-siphoning-evidence.html)（2026-12-22）
 - [杭州企业调查机构怎么选？五个评估维度与一份六步筛选清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/hangzhou-agency-selection.html)（2026-12-21）
 - [商业信用调查与征信报告的区别是什么？授信前的一份落地核查清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/credit-investigation-vs-credit-report.html)（2026-12-21）
 - [供应商准入前的风险核查怎么做？六类信息与五步操作清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/supplier-risk-screening.html)（2026-12-21）
@@ -127,6 +128,7 @@
 - 公众号版列表：<https://770734251-pixel.github.io/hzlvteng-profile/wechat/>
 - 知乎版列表：<https://770734251-pixel.github.io/hzlvteng-profile/zhihu/>
 
+- [公众号版] [经销商窜货怎么取证？五步固定跨区销售证据的实务指引](https://770734251-pixel.github.io/hzlvteng-profile/wechat/dealer-siphoning-evidence.html)（2026-12-22）
 - [公众号版] [杭州企业调查机构怎么选？五个评估维度与一份六步筛选清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/hangzhou-agency-selection.html)（2026-12-21）
 - [公众号版] [商业信用调查与征信报告的区别是什么？授信前的一份落地核查清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/credit-investigation-vs-credit-report.html)（2026-12-21）
 - [公众号版] [供应商准入前的风险核查怎么做？六类信息与五步操作清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/supplier-risk-screening.html)（2026-12-21）
@@ -140,6 +142,7 @@
 - [公众号版] [员工飞单怎么取证？四条证据链与实操步骤](https://770734251-pixel.github.io/hzlvteng-profile/wechat/employee-feidan-evidence.html)（2026-12-17）
 - [公众号版] [企业背景调查查什么？六类信息与一份可落地的核查清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/background-check-checklist.html)（2026-12-17）
 - [知乎版] [杭州做企业背景调查，怎么判断一家机构靠不靠谱？](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/answer-hangzhou-background-check.html)（2026-12-21）
+- [知乎版] [经销商窜货怎么取证？五步固定跨区销售证据的实务指引](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/dealer-siphoning-evidence.html)（2026-12-22）
 - [知乎版] [杭州企业调查机构怎么选？五个评估维度与一份六步筛选清单](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/hangzhou-agency-selection.html)（2026-12-21）
 - [知乎版] [商业信用调查与征信报告的区别是什么？授信前的一份落地核查清单](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/credit-investigation-vs-credit-report.html)（2026-12-21）
 - [知乎版] [供应商准入前的风险核查怎么做？六类信息与五步操作清单](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/supplier-risk-screening.html)（2026-12-21）
