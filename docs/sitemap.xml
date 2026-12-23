@@ -25,6 +25,18 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://770734251-pixel.github.io/hzlvteng-profile/platforms/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://770734251-pixel.github.io/hzlvteng-profile/insights/equity-transfer-due-diligence.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://770734251-pixel.github.io/hzlvteng-profile/insights/resume-fraud-verification.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -107,6 +119,12 @@
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://770734251-pixel.github.io/hzlvteng-profile/wechat/equity-transfer-due-diligence.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://770734251-pixel.github.io/hzlvteng-profile/wechat/resume-fraud-verification.html</loc>
@@ -195,6 +213,12 @@
   <url>
     <loc>https://770734251-pixel.github.io/hzlvteng-profile/zhihu/answer-hangzhou-background-check.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://770734251-pixel.github.io/hzlvteng-profile/zhihu/equity-transfer-due-diligence.html</loc>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
