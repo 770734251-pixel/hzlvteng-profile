@@ -107,6 +107,7 @@
 每日发布一篇企业风险管控与商业调查实务文章，已同步至 GitHub Pages：
 
 - 实务洞察列表：<https://770734251-pixel.github.io/hzlvteng-profile/insights/>
+- [高管离任审计怎么做？六类必查事项与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/executive-departure-audit.html)（2026-12-26）
 - [供应商围标怎么识别？七类异常迹象与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/supplier-bid-rigging-identification.html)（2026-12-25）
 - [门店选址客流调查怎么做？六个观察维度与五步实测清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/store-location-footfall-survey.html)（2026-12-24）
 - [股权转让尽调怎么查？受让方必查的七类信息与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/insights/equity-transfer-due-diligence.html)（2026-12-23）
@@ -132,6 +133,7 @@
 - 公众号版列表：<https://770734251-pixel.github.io/hzlvteng-profile/wechat/>
 - 知乎版列表：<https://770734251-pixel.github.io/hzlvteng-profile/zhihu/>
 
+- [公众号版] [高管离任审计怎么做？六类必查事项与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/executive-departure-audit.html)（2026-12-26）
 - [公众号版] [供应商围标怎么识别？七类异常迹象与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/supplier-bid-rigging-identification.html)（2026-12-25）
 - [公众号版] [门店选址客流调查怎么做？六个观察维度与五步实测清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/store-location-footfall-survey.html)（2026-12-24）
 - [公众号版] [股权转让尽调怎么查？受让方必查的七类信息与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/equity-transfer-due-diligence.html)（2026-12-23）
@@ -150,6 +152,7 @@
 - [公众号版] [员工飞单怎么取证？四条证据链与实操步骤](https://770734251-pixel.github.io/hzlvteng-profile/wechat/employee-feidan-evidence.html)（2026-12-17）
 - [公众号版] [企业背景调查查什么？六类信息与一份可落地的核查清单](https://770734251-pixel.github.io/hzlvteng-profile/wechat/background-check-checklist.html)（2026-12-17）
 - [知乎版] [杭州做企业背景调查，怎么判断一家机构靠不靠谱？](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/answer-hangzhou-background-check.html)（2026-12-21）
+- [知乎版] [高管离任审计怎么做？六类必查事项与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/executive-departure-audit.html)（2026-12-26）
 - [知乎版] [供应商围标怎么识别？七类异常迹象与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/supplier-bid-rigging-identification.html)（2026-12-25）
 - [知乎版] [门店选址客流调查怎么做？六个观察维度与五步实测清单](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/store-location-footfall-survey.html)（2026-12-24）
 - [知乎版] [股权转让尽调怎么查？受让方必查的七类信息与五步核查清单](https://770734251-pixel.github.io/hzlvteng-profile/zhihu/equity-transfer-due-diligence.html)（2026-12-23）
